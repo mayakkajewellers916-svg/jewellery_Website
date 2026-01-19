@@ -17,8 +17,8 @@ const contactInfo = [
   {
     icon: Mail,
     title: "Email",
-    details: ["info@divyajewels.com", "sales@divyajewels.com"],
-    href: "mailto:info@divyajewels.com",
+    details: ["info@Mayakkajewels.com", "sales@Mayakkajewels.com"],
+    href: "mailto:info@Mayakkajewels.com",
   },
   {
     icon: MapPin,
@@ -196,7 +196,7 @@ export default function ContactPage() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Divya Jewels Location"
+                title="Mayakka Jewels Location"
                 className="transition-all duration-500 group-hover:scale-105"
               />
               {/* Decorative border */}

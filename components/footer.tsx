@@ -254,7 +254,7 @@ export function Footer() {
               {/* WhatsApp */}
               <MagneticButton strength={0.2}>
                 <a 
-                  href="https://wa.me/919900954791" 
+                  href="https://api.whatsapp.com/send/?phone=9900954791&text&type=phone_number&app_absent=0" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center gap-3 text-cream/60 hover:text-emerald-400 transition-colors text-sm"

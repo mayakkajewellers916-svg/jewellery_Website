@@ -10,7 +10,6 @@ const products = [
     id: 1,
     name: "Royal Kundan Bridal Set",
     category: "Bridal Sets",
-    price: "₹4,85,000",
     image: "/images/collection/bridal-set.jpg",
     isNew: true,
   },
@@ -18,7 +17,6 @@ const products = [
     id: 2,
     name: "Heritage Kundan Necklace",
     category: "Necklaces",
-    price: "₹2,45,000",
     image: "/images/collection/kundan-necklace.jpg",
     isNew: false,
   },
@@ -26,7 +24,6 @@ const products = [
     id: 3,
     name: "Temple Gold Necklace",
     category: "Necklaces",
-    price: "₹3,20,000",
     image: "/images/collection/temple-jewelry.jpg",
     isNew: false,
   },
@@ -34,7 +31,6 @@ const products = [
     id: 4,
     name: "Pearl Jhumka Earrings",
     category: "Earrings",
-    price: "₹85,000",
     image: "/images/collection/jhumka-earrings.jpg",
     isNew: true,
   },
@@ -42,7 +38,6 @@ const products = [
     id: 5,
     name: "Meenakari Gold Bangles",
     category: "Bangles",
-    price: "₹1,65,000",
     image: "/images/collection/gold-bangles.jpg",
     isNew: false,
   },
@@ -50,7 +45,6 @@ const products = [
     id: 6,
     name: "Antique Ruby Ring",
     category: "Rings",
-    price: "₹95,000",
     image: "/images/collection/antique-ring.jpg",
     isNew: false,
   },
@@ -160,9 +154,6 @@ export function CollectionGrid() {
               <h3 className="font-serif text-lg text-cream font-medium mb-2 transition-transform duration-300 group-hover:translate-x-1">
                 {product.name}
               </h3>
-              <p className="text-gold font-medium text-lg">
-                {product.price}
-              </p>
             </div>
           </div>
         </AnimatedSection>

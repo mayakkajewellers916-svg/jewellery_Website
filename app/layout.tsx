@@ -16,27 +16,16 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: 'Divya Jewels | Exquisite Indian Heritage Jewelry',
+  title: 'Mayakka Jewellers | Exquisite Indian Heritage Jewelry',
   description: 'Discover timeless elegance with our handcrafted Indian jewelry collection. From traditional bridal sets to contemporary designs, experience luxury craftsmanship.',
   generator: 'v0.app',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/favicon.png',
+    apple: '/favicon.png',
   },
 }
+
+import { FloatingContact } from "@/components/ui/floating-contact"
 
 export default function RootLayout({
   children,
@@ -47,6 +36,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${cormorant.variable} ${montserrat.variable} font-sans antialiased`}>
         {children}
+        <FloatingContact />
         <Analytics />
       </body>
     </html>

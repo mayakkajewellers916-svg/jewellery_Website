@@ -4,7 +4,7 @@ import { CollectionGrid } from "@/components/collection/collection-grid"
 import { CollectionFilters } from "@/components/collection/collection-filters"
 
 export const metadata = {
-  title: "Collection | Divya Jewels",
+  title: "Collection | Mayakka Jewels",
   description: "Explore our exquisite collection of handcrafted Indian jewelry - from bridal sets to contemporary designs.",
 }
 

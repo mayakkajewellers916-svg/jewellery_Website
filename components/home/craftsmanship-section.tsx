@@ -83,7 +83,7 @@ export function CraftsmanshipSection() {
             </AnimatedSection>
             <AnimatedSection variant="fadeRight" delay={200}>
               <p className="text-navy/70 text-lg leading-relaxed mb-8">
-                For over three decades, Divya Jewels has been the trusted name for 
+                For over three decades, Mayakka Jewels has been the trusted name for 
                 families seeking authentic Indian jewelry. Our commitment to quality, 
                 tradition, and customer satisfaction sets us apart.
               </p>
