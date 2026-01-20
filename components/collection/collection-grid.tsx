@@ -50,9 +50,17 @@ const products = [
   },
 ]
 
-export function CollectionGrid() {
+interface CollectionGridProps {
+  activeCategory: string
+}
+
+export function CollectionGrid({ activeCategory }: CollectionGridProps) {
   const [hoveredId, setHoveredId] = useState<number | null>(null)
   const [likedIds, setLikedIds] = useState<Set<number>>(new Set())
+
+  const filteredProducts = activeCategory === "All" 
+    ? products 
+    : products.filter(p => p.category === activeCategory)
 
   const toggleLike = (id: number) => {
     setLikedIds(prev => {
@@ -68,8 +76,9 @@ export function CollectionGrid() {
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-      {products.map((product, index) => (
+      {filteredProducts.map((product, index) => (
         <AnimatedSection key={product.id} variant="fadeUp" delay={index * 100}>
+
           <div
             className="group relative bg-muted overflow-hidden cursor-pointer"
             onMouseEnter={() => setHoveredId(product.id)}

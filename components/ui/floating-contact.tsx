@@ -24,7 +24,7 @@ export function FloatingContact() {
       id: "whatsapp",
       icon: WhatsAppIcon,
       label: "WhatsApp",
-      href: "https://api.whatsapp.com/send/?phone=9900954791&text&type=phone_number&app_absent=0",
+      href: "https://wa.me/919900954791",
       color: "bg-[#25D366]",
       hoverColor: "hover:bg-[#128C7E]",
       iconColor: "text-white",

@@ -8,7 +8,7 @@ const testimonials = [
   {
     name: "Priya Sharma",
     location: "Mumbai",
-    text: "The bridal set I purchased for my daughter's wedding was absolutely stunning. The craftsmanship and attention to detail exceeded all expectations. Mayakka Jewels made her special day even more memorable.",
+    text: "The bridal set I purchased for my daughter's wedding was absolutely stunning. The craftsmanship and attention to detail exceeded all expectations. Mayakka Jewellers made her special day even more memorable.",
     rating: 5,
   },
   {

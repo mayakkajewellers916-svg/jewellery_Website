@@ -131,7 +131,7 @@ export default function AboutPage() {
                 <div className="space-y-6 text-navy/70 leading-relaxed">
                   <p>
                     In 1985, in the heart of Mumbai's legendary Zaveri Bazaar, Mr. Rajendra Mehta 
-                    founded Mayakka Jewels with a vision to preserve and celebrate India's rich 
+                    founded Mayakka Jewellers with a vision to preserve and celebrate India's rich
                     jewelry-making heritage.
                   </p>
                   <p>
@@ -143,7 +143,7 @@ export default function AboutPage() {
                   <p>
                     Today, our team of over 100 master artisans continues to create pieces that 
                     honor tradition while embracing contemporary aesthetics. Each creation from 
-                    Mayakka Jewels carries within it the passion, skill, and dedication of generations.
+                    Mayakka Jewellers carries within it the passion, skill, and dedication of generations.
                   </p>
                 </div>
               </AnimatedSection>
@@ -244,7 +244,7 @@ export default function AboutPage() {
               </AnimatedSection>
               <AnimatedSection variant="fadeRight" delay={200}>
                 <p className="text-cream/70 leading-relaxed mb-8">
-                  Step into our flagship showroom and experience the world of Mayakka Jewels. 
+                  Step into our flagship showroom and experience the world of Mayakka Jewellers.
                   Our knowledgeable consultants are ready to guide you through our collections 
                   and help you find the perfect piece for any occasion.
                 </p>
@@ -261,7 +261,7 @@ export default function AboutPage() {
               <div className="relative aspect-[4/3] overflow-hidden group">
                 <Image
                   src="/images/showroom.jpg"
-                  alt="Mayakka Jewels showroom"
+                  alt="Mayakka Jewellers showroom"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />

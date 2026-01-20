@@ -1,10 +1,9 @@
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
-import { CollectionGrid } from "@/components/collection/collection-grid"
-import { CollectionFilters } from "@/components/collection/collection-filters"
+import { CollectionContent } from "@/components/collection/collection-content"
 
 export const metadata = {
-  title: "Collection | Mayakka Jewels",
+  title: "Collection | Mayakka Jewellers",
   description: "Explore our exquisite collection of handcrafted Indian jewelry - from bridal sets to contemporary designs.",
 }
 
@@ -29,15 +28,11 @@ export default function CollectionPage() {
         </div>
       </section>
 
-      {/* Collection Content */}
-      <section className="py-12 md:py-16 bg-navy-light">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <CollectionFilters />
-          <CollectionGrid />
-        </div>
-      </section>
+      <CollectionContent />
 
       <Footer />
     </main>
   )
 }
+
+

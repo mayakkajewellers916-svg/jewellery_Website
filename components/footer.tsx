@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 import { Instagram, Facebook, Phone, Mail, MapPin, ArrowUp, MessageCircle } from "lucide-react"
 import { motion, useInView } from "framer-motion"
@@ -98,12 +99,21 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <motion.div className="space-y-4" variants={itemVariants}>
-            <motion.h3 
-              className="font-serif text-2xl font-semibold text-gold"
-              whileHover={{ scale: 1.02 }}
-            >
-              Mayakka Jewellers
-            </motion.h3>
+            <Link href="/" className="flex items-center gap-3 group">
+              <Image 
+                src="/logo.png" 
+                alt="Mayakka Jewellers" 
+                width={40} 
+                height={40} 
+                className="w-10 h-10 object-contain"
+              />
+              <motion.h3 
+                className="font-serif text-2xl font-semibold text-gold"
+                whileHover={{ scale: 1.02 }}
+              >
+                Mayakka Jewellers
+              </motion.h3>
+            </Link>
             <p className="text-cream/60 text-sm leading-relaxed">
               Crafting timeless elegance since 1985. Each piece tells a story of heritage, 
               artistry, and the enduring beauty of Indian craftsmanship.
@@ -254,7 +264,7 @@ export function Footer() {
               {/* WhatsApp */}
               <MagneticButton strength={0.2}>
                 <a 
-                  href="https://api.whatsapp.com/send/?phone=9900954791&text&type=phone_number&app_absent=0" 
+                  href="https://wa.me/919900954791"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center gap-3 text-cream/60 hover:text-emerald-400 transition-colors text-sm"

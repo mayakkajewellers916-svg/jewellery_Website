@@ -196,7 +196,7 @@ export default function ContactPage() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Mayakka Jewels Location"
+                title="Mayakka Jewellers Location"
                 className="transition-all duration-500 group-hover:scale-105"
               />
               {/* Decorative border */}

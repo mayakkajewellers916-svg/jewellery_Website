@@ -1,7 +1,7 @@
 "use client"
 
 import React from "react"
-
+import Image from "next/image"
 import Link from "next/link"
 import { useState, useEffect } from "react"
 import { Menu, X, Sparkles } from "lucide-react"
@@ -97,7 +97,7 @@ export function Navigation() {
       x: 0, 
       opacity: 1,
       transition: { 
-        type: "spring",
+        type: "spring" as const,
         stiffness: 100,
         damping: 15
       }
@@ -132,10 +132,17 @@ export function Navigation() {
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
             <MagneticButton strength={0.15}>
-              <Link href="/" className="group flex items-center gap-2 relative">
+              <Link href="/" className="group flex items-center gap-3 relative">
                 <motion.div
                   className="absolute -inset-4 bg-gold/5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                   layoutId="logo-bg"
+                />
+                <Image 
+                  src="/logo.png" 
+                  alt="Mayakka Jewellers" 
+                  width={40} 
+                  height={40} 
+                  className="w-10 h-10 object-contain relative z-10"
                 />
                 <motion.span 
                   className="font-serif text-2xl md:text-3xl font-semibold text-gold tracking-wide relative"
